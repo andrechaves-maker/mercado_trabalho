@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "error": "#ba1a1a", "secondary-fixed": "#6ffbbe", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "surface-dim": "#cbdbf5", "surface-container-low": "#eff4ff", "on-primary-fixed": "#341100", "tertiary-fixed-dim": "#bec6e0", "surface-container-highest": "#d3e4fe", "on-error-container": "#93000a", "surface-bright": "#f8f9ff", "on-primary-container": "#582200", "tertiary-container": "#929ab2", "on-error": "#ffffff", "background": "#f8f9ff", "inverse-surface": "#213145", "outline-variant": "#e0c0b1", "on-background": "#0b1c30", "surface-container": "#e5eeff", "on-tertiary-container": "#2a3246", "on-tertiary": "#ffffff", "inverse-primary": "#ffb690", "secondary-fixed-dim": "#4edea3", "tertiary": "#565e74", "on-surface-variant": "#584237", "inverse-on-surface": "#eaf1ff", "surface": "#f8f9ff", "on-secondary-fixed": "#002113", "outline": "#8c7164", "primary-container": "#f97316", "secondary": "#006c49", "primary-fixed": "#ffdbca", "on-secondary-container": "#00714d", "on-primary": "#ffffff", "on-secondary": "#ffffff", "on-tertiary-fixed": "#131b2e", "on-surface": "#0b1c30", "secondary-container": "#6cf8bb", "on-tertiary-fixed-variant": "#3f465c", "tertiary-fixed": "#dae2fd", "surface-variant": "#d3e4fe", "primary-fixed-dim": "#ffb690", "primary": "#9d4300", "on-primary-fixed-variant": "#783200", "on-secondary-fixed-variant": "#005236", "surface-container-high": "#dce9ff", "surface-tint": "#9d4300" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-xs": "0.25rem", "margin-desktop": "2.5rem", "space-md": "1rem", "margin": "1rem", "gutter-desktop": "1.5rem", "space-2xl": "3rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "gutter": "1rem", "space-xl": "2rem" }, "fontFamily": { "display-lg-mobile": ["Bricolage Grotesque"], "headline-lg-mobile": ["Bricolage Grotesque"], "label-lg": ["DM Sans"], "headline-md": ["Bricolage Grotesque"], "label-sm": ["DM Sans"], "title-md": ["DM Sans"], "display-lg": ["Bricolage Grotesque"], "body-md": ["DM Sans"], "body-lg": ["DM Sans"], "numeric-balance": ["Bricolage Grotesque"], "headline-lg": ["Bricolage Grotesque"] }, "fontSize": { "display-lg-mobile": ["36px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg-mobile": ["26px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "title-md": ["18px", { "lineHeight": "24px", "fontWeight": "700" }], "display-lg": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "numeric-balance": ["38px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg": ["32px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#f8f9ff;scroll-behavior:smooth;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-space-md flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><img alt="Impulso Jovem Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrAx69dVr_ZseZYTNDFgGUihwFPyoeHNWhfQf9QVYQWf9QVqyfo5Z24IjqT56UOrehDBBSs_dKlS-aqpbUdRgknmFdfJt3h4xq-HCHBSq5lSOTYKnQWB9WagHshsszJvDxyxOJF3MpM3mFhFkesUQ5YWp3LXE5T-W78YHGkppUmCU-stZcF36kISQWVibAwrKNs-9VDr_-qcVf9ekyRKqNNEvU7aDlms9UaDB076rzmL"><div class="flex flex-col truncate"><span class="font-title-md text-title-md text-on-surface tracking-tight leading-tight truncate">Impulso Jovem</span><span class="font-label-sm text-label-sm text-primary font-bold leading-none">Início</span></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Buscar recursos" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high/60 transition-colors"></button><div class="p-0.5 rounded-full ring-2 ring-primary-container/30"></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full">
+<!-- 1. HERO SECTION -->
+<section class="px-space-md pt-space-md pb-space-lg flex flex-col gap-space-md relative overflow-hidden">
+<!-- Ambient micro glow -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-primary-container/15 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-44 -left-10 w-40 h-40 bg-secondary-container/20 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-center gap-space-xs self-start">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+        Acabou o Ensino Médio? O que fazer agora?
+      </span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">
+        Do Ensino Médio ao 1º Emprego e <span class="text-primary-container">Independência Financeira</span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Tudo o que você precisa saber para construir seu currículo do zero, passar na entrevista e não se enrolar com o seu primeiro salário.
+      </p>
+</div>
+<!-- Quick Stats Pills -->
+<div class="flex flex-wrap gap-2 py-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/40 text-on-secondary-fixed font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[15px] text-secondary">verified</span>
+        100% Gratuito
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]">chat_bubble_outline</span>
+        Sem termos difíceis
+      </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]">groups</span>
+        +12 mil jovens
+      </span>
+</div>
+<!-- Hero Visual Photo -->
+<div class="relative w-full h-44 rounded-lg overflow-hidden shadow-sm bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Grupo diverso e animado de três jovens brasileiros entre 18 e 21 anos sorrindo comemorando o primeiro dia de trabalho em um escritório moderno e acolhedor, tons quentes de coral e luz natural da manhã, roupas casuais elegantes, estilo editorial autêntico e inspirador." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoSzt_wMlI_b1J5oa4vFbzcuMjJmyAdseLoy6q9XWaz9P9r2YN6wq4aapQmsH1lwucWYVVd9iz1kQ_Iw3cKhABk3SF8YbHt6wSGYwGJUsegA3OkF74XS64FbTU3-A2jTSicv3tjKXmDYmr8wbFvlC73zmswCNgpZuV0GuvozmDi00u7t54I5kRP6hVfGe8cWPHfGML5V24HM53qRaGfJgqhZ2EDSkr7Es_hHT5WAlV">
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent flex items-end p-space-md">
+<span class="font-label-lg text-label-lg text-surface-container-lowest">Seu futuro começa com um primeiro passo consciente.</span>
+</div>
+</div>
+<!-- CTA Stack -->
+<div class="flex flex-col gap-2.5 pt-1">
+<a class="w-full h-12 px-space-md rounded-full bg-primary-container text-surface-container-lowest font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-[0_8px_18px_-4px_rgba(249,115,22,0.35)] active:scale-[0.98] transition-transform" href="#trilha-carreira">
+<span class="material-symbols-outlined text-[20px]">rocket_launch</span>
+        Trilha do 1º Emprego
+      </a>
+<a class="w-full h-12 px-space-md rounded-full bg-surface-container-high text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 active:bg-surface-container-highest transition-colors" href="#guia-financeiro">
+<span class="material-symbols-outlined text-[20px] text-primary">savings</span>
+        Começar Guia Financeiro
+      </a>
+</div>
+</section>
+<!-- 2. DIAGNÓSTICO RÁPIDO DO JOVEM (Interativo) -->
+<section class="px-space-md py-space-lg bg-surface-container-low flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">touch_app</span>
+        Passo 0: Autoavaliação
+      </div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Qual é o seu momento atual?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Toque na sua realidade para adaptarmos o conteúdo pra você:</p>
+</div>
+<div class="flex flex-col gap-2.5" id="diagnostic-group">
+<!-- Opção 1 -->
+<button class="diagnostic-card w-full text-left p-space-md rounded-lg bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex items-start gap-space-sm active:scale-[0.99]" onclick="selectDiagnostic(this, 'rapido')" type="button">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary-container flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">bolt</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface">Quero meu 1º emprego rápido</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Foco total em vagas de Jovem Aprendiz ou Estágio remunerado sem experiência.</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[22px] self-center check-icon">radio_button_unchecked</span>
+</button>
+<!-- Opção 2 -->
+<button class="diagnostic-card w-full text-left p-space-md rounded-lg bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex items-start gap-space-sm active:scale-[0.99]" onclick="selectDiagnostic(this, 'orientacao')" type="button">
+<div class="w-10 h-10 rounded-full bg-secondary-container/60 flex items-center justify-center text-secondary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">explore</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface">Não sei qual profissão seguir</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Preciso mapear minhas habilidades, interesses e testar cursos curtos gratuitos.</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[22px] self-center check-icon">radio_button_unchecked</span>
+</button>
+<!-- Opção 3 -->
+<button class="diagnostic-card w-full text-left p-space-md rounded-lg bg-surface-container-lowest shadow-sm hover:shadow-md transition-all flex items-start gap-space-sm active:scale-[0.99]" onclick="selectDiagnostic(this, 'financas')" type="button">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-tertiary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">account_balance_wallet</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface">Já ganho meu dinheiro mas suma</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Não sobra nada no fim do mês e quero aprender a organizar os gastos sem sufoco.</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[22px] self-center check-icon">radio_button_unchecked</span>
+</button>
+</div>
+<!-- Feedback interativo do diagnóstico -->
+<div class="p-space-md rounded-lg bg-surface-container hidden flex-col gap-2" id="diagnostic-feedback">
+<div class="flex items-center gap-2 text-primary font-label-lg text-label-lg">
+<span class="material-symbols-outlined text-[18px]">lightbulb</span>
+        Recomendação para você:
+      </div>
+<p class="font-body-md text-body-md text-on-surface" id="diagnostic-text"></p>
+</div>
+</section>
+<!-- 3. PILAR 1: TRILHA MERCADO DE TRABALHO -->
+<section class="px-space-md py-space-lg flex flex-col gap-space-lg" id="trilha-carreira">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">work</span>
+        Pilar 01 • Mercado de Trabalho
+      </div>
+<div class="flex items-center gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Passo a Passo para Entrar no Mercado</h2>
+<span class="material-symbols-outlined text-primary-container text-[24px]">rocket_launch</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Do rascunho em papel ao contrato assinado com clareza e sem neura.</p>
+</div>
+<!-- Timeline vertical -->
+<div class="relative flex flex-col gap-space-md">
+<!-- Linha guia da timeline -->
+<div class="absolute left-5 top-4 bottom-4 w-0.5 bg-surface-container-high -z-0"></div>
+<!-- Passo 01 -->
+<div class="relative flex items-start gap-space-md z-10">
+<div class="w-10 h-10 rounded-full bg-primary-container text-surface-container-lowest font-headline-md text-headline-md flex items-center justify-center flex-shrink-0 shadow-sm">
+          1
+        </div>
+<div class="flex-1 p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Currículo Sem Experiência</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">Fundamento</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Não deixe em branco! Coloque feiras de ciências, trabalhos voluntários na comunidade, liderança de grêmio, cursos online gratuitos (como informática) e suas qualidades (pontualidade, vontade de aprender).
+          </p>
+<div class="p-space-xs rounded bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">tips_and_updates</span>
+<span class="font-label-sm text-label-sm text-on-surface">Dica de ouro: mantenha o currículo em 1 página só em PDF.</span>
+</div>
+<button class="mt-1 h-10 px-space-md rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold flex items-center justify-center gap-2 active:bg-surface-container-highest transition-colors" onclick="alert('Modelo pronto aberto! Formato padrão aceito por 98% dos RHs.')" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+            Gerador de Modelo de Currículo Grátis
+          </button>
+</div>
+</div>
+<!-- Passo 02 -->
+<div class="relative flex items-start gap-space-md z-10">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container font-headline-md text-headline-md flex items-center justify-center flex-shrink-0 shadow-sm">
+          2
+        </div>
+<div class="flex-1 p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Onde estão as vagas?</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm font-bold">Oportunidades</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Empresas médias e grandes são obrigadas pela <strong>Lei da Aprendizagem</strong> a contratar jovens de 14 a 24 anos. Busque também por <strong>Estágios de Ensino Médio/Técnico</strong> (via CIEE, Nube) e cargos de <strong>Assistente Júnior</strong> no LinkedIn e no CATE da sua cidade.
+          </p>
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">CIEE</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">Nube</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">Sites Trabalhe Conosco</span>
+</div>
+</div>
+</div>
+<!-- Passo 03 -->
+<div class="relative flex items-start gap-space-md z-10">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface font-headline-md text-headline-md flex items-center justify-center flex-shrink-0 shadow-sm">
+          3
+        </div>
+<div class="flex-1 p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Entrevista sem Medo</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Prática</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            O recrutador sabe que você não tem experiência profissional. Ele quer ver energia, honestidade e interesse pela empresa.
+          </p>
+<div class="flex flex-col gap-1.5 pt-1">
+<div class="flex items-start gap-2 text-on-surface font-body-md text-body-md">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span>
+<span><strong>"Me fale sobre você":</strong> Conte sua história de formação, seus hobbies construtivos e por que quer essa vaga.</span>
+</div>
+<div class="flex items-start gap-2 text-on-surface font-body-md text-body-md">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">cancel</span>
+<span><strong>O que nunca dizer:</strong> "Só quero o dinheiro" ou falar mal da sua escola e professores anteriores.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Passo 04 -->
+<div class="relative flex items-start gap-space-md z-10">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-headline-md text-headline-md flex items-center justify-center flex-shrink-0 shadow-sm">
+          4
+        </div>
+<div class="flex-1 p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface">Direitos Básicos do Jovem</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-container/20 text-on-primary-container font-label-sm text-label-sm font-bold">CLT Descomplicada</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Conhecer as regras evita abusos e te dá segurança jurídica desde o primeiro expediente:
+          </p>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-primary font-bold">Carga Horária</span>
+<span class="font-body-md text-body-md text-on-surface">4h a 6h/dia para Aprendiz (não atrapalha o estudo).</span>
+</div>
+<div class="p-2 rounded bg-surface-container-low flex flex-col">
+<span class="font-label-sm text-label-sm text-primary font-bold">Benefícios</span>
+<span class="font-body-md text-body-md text-on-surface">Vale-Transporte obrigatório e férias coincidentes com a escola.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. PILAR 2: EDUCAÇÃO FINANCEIRA DESCOMPLICADA -->
+<section class="px-space-md py-space-lg bg-surface-container-low flex flex-col gap-space-lg" id="guia-financeiro">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-primary-container font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">savings</span>
+        Pilar 02 • Dinheiro com Sabedoria
+      </div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Aprenda a Cuidar do Seu Dinheiro</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Ganhar o próprio salário é libertador. Saber usá-lo é o que garante que você nunca volte a depender de ninguém.</p>
+</div>
+<!-- Regra 50/30/20 Card -->
+<div class="p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">A Regra 50 / 30 / 20</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Fórmula simples para não fechar no vermelho</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">pie_chart</span>
+</div>
+</div>
+<!-- Barra tripartida visual -->
+<div class="flex h-3 w-full rounded-full overflow-hidden bg-surface-container">
+<div class="h-full bg-primary-container" style="width: 50%;"></div>
+<div class="h-full bg-surface-container-highest" style="width: 30%;"></div>
+<div class="h-full bg-secondary" style="width: 20%;"></div>
+</div>
+<div class="flex flex-col gap-3">
+<!-- 50% -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container/20 text-on-primary-container font-label-sm text-label-sm font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+            50%
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface">Sobrevivência &amp; Ajuda em Casa</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Passagem, recarga de celular, contas básicas acordadas com a família e alimentação no trabalho.</span>
+</div>
+</div>
+<!-- 30% -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+            30%
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface">Estilo de Vida &amp; Lazer</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Cinema, lanche com a galera, roupas novas e hobbies. Você trabalhou o mês todo e merece comemorar sem culpa!</span>
+</div>
+</div>
+<!-- 20% -->
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-secondary font-label-sm text-label-sm font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+            20%
+          </div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-title-md text-on-surface">Reserva de Emergência &amp; Cursos</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Seu passaporte de segurança: guardar para imprevistos e investir em certificações que dobrem seu salário no próximo ano.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Ciladas Financeiras aos 18 Anos -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[20px]">warning</span>
+<h3 class="font-title-md text-title-md text-on-surface">Ciladas Clássicas aos 18 Anos</h3>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Cilada 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-error-container text-error flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">credit_card_off</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Cartão de Crédito "Fácil"</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Limite de crédito NÃO é salário extra. Pagar o mínimo do cartão vira uma bola de neve com juros de mais de 400% ao ano.</span>
+</div>
+</div>
+<!-- Cilada 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-error-container text-error flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Parcelar até o infinito</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Dez parcelas de R$ 80 parecem pouco até você somar com outras três compras e comprometer o salário de meses futuros.</span>
+</div>
+</div>
+<!-- Cilada 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest shadow-sm flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-secondary flex items-center justify-center flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">account_balance</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Dica amiga: Conta Digital Zero Tarifa</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Nunca pague manutenção de conta corrente nem taxa de transferência. Jovens têm direito a serviços essenciais gratuitos.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SIMULADOR INTERATIVO 'MEU PRIMEIRO SALÁRIO' -->
+<section class="px-space-md py-space-lg flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-secondary font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">calculate</span>
+        Simulador Visual
+      </div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Calculadora do Meu Salário</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Digite o valor que você vai receber e veja a divisão mágica acontecer na hora:</p>
+</div>
+<!-- Card da Calculadora -->
+<div class="p-space-md rounded-lg bg-surface-container shadow-sm flex flex-col gap-space-md">
+<!-- Entrada de Salário -->
+<div class="flex flex-col gap-2">
+<label class="font-label-lg text-label-lg text-on-surface" for="salary-input">Salário Bruto Previsto (R$)</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 font-headline-md text-headline-md text-on-surface-variant">R$</span>
+<input class="w-full h-14 pl-14 pr-4 rounded-full bg-surface-container-lowest text-on-surface font-numeric-balance text-headline-md focus:outline-none focus:ring-2 focus:ring-primary-container shadow-sm" id="salary-input" max="10000" min="100" oninput="updateSalarySplit(this.value)" step="50" type="number" value="1412">
+</div>
+<div class="flex gap-2 pt-1 overflow-x-auto">
+<button class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm active:bg-primary-fixed" onclick="setPresetSalary(800)" type="button">Aprendiz 4h (R$ 800)</button>
+<button class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm active:bg-primary-fixed" onclick="setPresetSalary(1100)" type="button">Aprendiz 6h (R$ 1.100)</button>
+<button class="px-3 py-1 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm shadow-sm active:bg-primary-fixed" onclick="setPresetSalary(1412)" type="button">Mínimo (R$ 1.412)</button>
+</div>
+</div>
+<!-- Divisores Visuais de Dinheiro -->
+<div class="flex flex-col gap-space-sm pt-2">
+<!-- Essenciais (50%) -->
+<div class="p-3 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+              Gastos Fixos &amp; Ajuda em Casa (50%)
+            </span>
+<span class="font-headline-md text-headline-md text-primary-container" id="amount-fixed">R$ 706</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full w-1/2"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Transporte, plano de celular e boletos prioritários.</span>
+</div>
+<!-- Lazer (30%) -->
+<div class="p-3 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-tertiary"></span>
+              Lazer &amp; Bem-Estar (30%)
+            </span>
+<span class="font-headline-md text-headline-md text-on-surface" id="amount-lifestyle">R$ 423</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[30%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Lanches, passeios no fim de semana e itens pessoais.</span>
+</div>
+<!-- Futuro (20%) -->
+<div class="p-3 rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+              Reserva &amp; Qualificação (20%)
+            </span>
+<span class="font-headline-md text-headline-md text-secondary" id="amount-future">R$ 283</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[20%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Para emergências e cursos técnicos que geram promoção.</span>
+</div>
+</div>
+<!-- Dica de Ouro -->
+<div class="p-3 rounded bg-secondary-container/40 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[22px] flex-shrink-0 mt-0.5">military_tech</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-secondary-container">Dica de Ouro</span>
+<span class="font-body-md text-body-md text-on-surface">Comece guardando nem que seja <strong>R$ 50 por mês</strong> para criar o hábito! Constância vale muito mais do que valor alto no início.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. FEED DE OPORTUNIDADES & CURSOS GRATUITOS -->
+<section class="px-space-md py-space-lg bg-surface-container-low flex flex-col gap-space-md" id="vagas-cursos">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-primary-container font-label-sm text-label-sm font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+        Radar de Início Rápido
+      </div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Oportunidades &amp; Cursos Abertos</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Vagas reais sem pedido de experiência prévia e capacitações com certificado.</p>
+</div>
+<!-- Filtros em Tags -->
+<div class="flex gap-2 overflow-x-auto pb-1" id="opportunity-filters">
+<button class="px-3.5 py-1.5 rounded-full bg-primary-container text-surface-container-lowest font-label-sm text-label-sm font-bold flex-shrink-0 filter-btn" onclick="filterCards('todos', this)" type="button">Todos</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex-shrink-0 filter-btn" onclick="filterCards('aprendiz', this)" type="button">Jovem Aprendiz</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex-shrink-0 filter-btn" onclick="filterCards('curso', this)" type="button">Cursos Livres</button>
+<button class="px-3.5 py-1.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm flex-shrink-0 filter-btn" onclick="filterCards('tech', this)" type="button">Tecnologia</button>
+</div>
+<!-- Cards de Oportunidades -->
+<div class="flex flex-col gap-space-sm" id="opportunities-list">
+<!-- Card 1 -->
+<div class="opp-card p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-3" data-category="aprendiz">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Logotipo moderno e limpo de empresa corporativa de logística parceira com letras em azul marinho e laranja sobre fundo claro minimalista." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGGOrzQrUL2CVNXOaFzc1SIw9dB8bBRhxUkX7Uio5fGCYy95fFGiA6FJM9V-R2CxTXUn5m8xIDsKv8gnK8y6IC_0Xss8D_Cf_g1PT-MJOrug5EGwgQd60t2vO1vltuu75uMj7za9npcyxYpIqTwLy6tm5xnqizAxrHvKI2ferEnoHr_EZG7WDOgRn9IxtPp3Rt73kPJStPm2gc1DNtFgttaS-8OOaNDT6n2vjpQoJp">
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface truncate">Jovem Aprendiz Administrativo</span>
+<span class="font-body-md text-body-md text-on-surface-variant truncate">Rede Logística Nacional • São Paulo / Híbrido</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Atuação no suporte ao atendimento, organização de planilhas e arquivos digitais. Carga horária reduzida pensada para estudantes.
+        </p>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary font-label-sm text-label-sm font-bold">Bolsa: R$ 980</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• 4h/dia + VT</span>
+</div>
+<button class="h-9 px-4 rounded-full bg-primary-container text-surface-container-lowest font-label-sm text-label-sm font-bold flex items-center gap-1 active:scale-95 transition-transform" onclick="alert('Inscrição redirecionada para o portal parceiro seguro!')" type="button">
+            Ver Detalhes
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="opp-card p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-3" data-category="curso">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed overflow-hidden flex-shrink-0 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]">school</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface truncate">Curso: Pacote Office &amp; Comunicação</span>
+<span class="font-body-md text-body-md text-on-surface-variant truncate">Fundação Educacional Aberta • 100% Online</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Aprenda Excel prático, Word para relatórios e redação de e-mails formais. O diferencial mais requisitado nas primeiras entrevistas.
+        </p>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold">20h • Certificado Grátis</span>
+</div>
+
+</div>
+</div>
+<!-- Card 3 -->
+<div class="opp-card p-space-md rounded-lg bg-surface-container-lowest shadow-sm flex flex-col gap-3" data-category="tech">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-secondary-container overflow-hidden flex-shrink-0 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">terminal</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<span class="font-title-md text-title-md text-on-surface truncate">Programa Trainee Suporte &amp; Tech</span>
+<span class="font-body-md text-body-md text-on-surface-variant truncate">Fintech Inovadora • Remoto</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Sem exigência de faculdade! Buscam jovens com curiosidade digital para aprender suporte a clientes e noções de lógica de programação.
+        </p>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-bold">R$ 1.550 + Benefícios</span>
+</div>
+<button class="h-9 px-4 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-bold flex items-center gap-1 active:bg-surface-container-highest transition-colors" onclick="alert('Vaga salva em seus favoritos!')" type="button">
+            Candidatar-se
+            <span class="material-symbols-outlined text-[16px]">send</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. COMUNIDADE & MENTORIA VOLUNTÁRIA -->
+<section class="px-space-md py-space-xl flex flex-col gap-space-md">
+<div class="p-space-lg rounded-xl bg-gradient-to-br from-primary-fixed to-surface-container-high shadow-md relative overflow-hidden flex flex-col gap-space-md">
+<!-- Elemento visual decorativo em SVG inline -->
+<div class="absolute -right-6 -bottom-6 w-32 h-32 opacity-20 pointer-events-none">
+<svg class="text-primary-container w-full h-full" fill="currentColor" viewBox="0 0 100 100">
+<path d="M50 0 L100 50 L50 100 L0 50 Z"></path>
+</svg>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest text-primary-container flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[26px]">volunteer_activism</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-primary-fixed">Mentoria Solidária</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Conecte-se com profissionais de RH reais</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-md text-headline-md text-on-primary-fixed">Ficou com alguma dúvida sobre sua entrevista ou currículo?</h3>
+
+</div>
+
+
+</div>
+<!-- Rodapé amigável embutido na Single Page -->
+<div class="text-center pt-space-md pb-space-sm flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="font-label-sm text-label-sm font-bold">Impulso Jovem • Projeto Integrado de Impacto Social</span>
+<span class="font-body-md text-body-md text-[12px]">Construído com respeito aos seus sonhos e ao seu primeiro salário.</span>
+</div>
+</section>
+</div>
+<script>
+  // Diagnóstico interativo
+  function selectDiagnostic(el, type) {
+    const allCards = document.querySelectorAll('.diagnostic-card');
+    allCards.forEach(c => {
+      c.classList.remove('ring-2', 'ring-primary-container', 'bg-surface-container');
+      const icon = c.querySelector('.check-icon');
+      if (icon) {
+        icon.textContent = 'radio_button_unchecked';
+        icon.classList.remove('text-primary-container');
+        icon.classList.add('text-outline-variant');
+      }
+    });
+
+    el.classList.add('ring-2', 'ring-primary-container', 'bg-surface-container');
+    const checked = el.querySelector('.check-icon');
+    if (checked) {
+      checked.textContent = 'check_circle';
+      checked.classList.add('text-primary-container');
+      checked.classList.remove('text-outline-variant');
+    }
+
+    const feedback = document.getElementById('diagnostic-feedback');
+    const feedbackText = document.getElementById('diagnostic-text');
+    feedback.classList.remove('hidden');
+    feedback.classList.add('flex');
+
+    if (type === 'rapido') {
+      feedbackText.innerHTML = 'Foque no <strong>Passo 01 e 02</strong> da Trilha de Carreira abaixo. O segredo é disparar o currículo otimizado para o formato Jovem Aprendiz ainda hoje!';
+    } else if (type === 'orientacao') {
+      feedbackText.innerHTML = 'Explore nossos <strong>Cursos Livres de Entrada</strong> na seção inferior para experimentar áreas como Tecnologia e Comunicação sem gastar nada.';
+    } else {
+      feedbackText.innerHTML = 'Vá direto para a nossa <strong>Calculadora do Salário</strong> e adote a <strong>Regra 50/30/20</strong> para ver seu dinheiro render até o dia 30.';
+    }
+  }
+
+  // Calculadora Dinâmica de Salário
+  function updateSalarySplit(val) {
+    const salary = parseFloat(val) || 0;
+    const fixed = Math.round(salary * 0.50);
+    const lifestyle = Math.round(salary * 0.30);
+    const future = Math.round(salary * 0.20);
+
+    document.getElementById('amount-fixed').textContent = 'R$ ' + fixed.toLocaleString('pt-BR');
+    document.getElementById('amount-lifestyle').textContent = 'R$ ' + lifestyle.toLocaleString('pt-BR');
+    document.getElementById('amount-future').textContent = 'R$ ' + future.toLocaleString('pt-BR');
+  }
+
+  function setPresetSalary(amount) {
+    const input = document.getElementById('salary-input');
+    input.value = amount;
+    updateSalarySplit(amount);
+  }
+
+  // Filtros de Vagas e Oportunidades
+  function filterCards(category, btn) {
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    filterButtons.forEach(b => {
+      b.classList.remove('bg-primary-container', 'text-surface-container-lowest', 'font-bold');
+      b.classList.add('bg-surface-container-lowest', 'text-on-surface');
+    });
+
+    btn.classList.add('bg-primary-container', 'text-surface-container-lowest', 'font-bold');
+    btn.classList.remove('bg-surface-container-lowest', 'text-on-surface');
+
+    const cards = document.querySelectorAll('.opp-card');
+    cards.forEach(card => {
+      if (category === 'todos' || card.getAttribute('data-category') === category) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary-container font-bold"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="financas" href="#financas"></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-colors" data-path="ferramentas" href="#ferramentas"></a></div></nav>
+
+</body></html>
