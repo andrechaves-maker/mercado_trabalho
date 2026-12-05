@@ -36,15 +36,27 @@
   }
 
   // Calculadora Dinâmica de Salário
-  function updateSalarySplit(val) {
-    const salary = parseFloat(val) || 0;
-    const fixed = Math.round(salary * 0.50);
-    const lifestyle = Math.round(salary * 0.30);
-    const future = Math.round(salary * 0.20);
+  const fmtMoney = (v) => 'R$ ' + v.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-    document.getElementById('amount-fixed').textContent = 'R$ ' + fixed.toLocaleString('pt-BR');
-    document.getElementById('amount-lifestyle').textContent = 'R$ ' + lifestyle.toLocaleString('pt-BR');
-    document.getElementById('amount-future').textContent = 'R$ ' + future.toLocaleString('pt-BR');
+  function updateSalarySplit(val) {
+    const gross = parseFloat(val) || 0;
+    const inss = Math.round(gross * 0.075 * 100) / 100;
+    const vt = Math.min(Math.round(gross * 0.06 * 100) / 100, 150);
+    const net = Math.max(gross - inss - vt, 0);
+
+    const fixed = Math.round(net * 0.50);
+    const lifestyle = Math.round(net * 0.30);
+    const future = Math.round(net * 0.20);
+
+    const setText = (id, text) => { const el = document.getElementById(id); if (el) el.textContent = text; };
+
+    setText('amount-inss', '- ' + fmtMoney(inss));
+    setText('amount-vt', '- ' + fmtMoney(vt));
+    setText('amount-net', fmtMoney(net));
+    setText('base-net-label', fmtMoney(net));
+    setText('amount-fixed', 'R$ ' + fixed.toLocaleString('pt-BR'));
+    setText('amount-lifestyle', 'R$ ' + lifestyle.toLocaleString('pt-BR'));
+    setText('amount-future', 'R$ ' + future.toLocaleString('pt-BR'));
   }
 
   function setPresetSalary(amount) {
@@ -52,6 +64,12 @@
     input.value = amount;
     updateSalarySplit(amount);
   }
+
+  // Inicializa com o valor padrão do input
+  document.addEventListener('DOMContentLoaded', () => {
+    const input = document.getElementById('salary-input');
+    if (input) updateSalarySplit(input.value);
+  });
 
   // Filtros de Vagas e Oportunidades
   function filterCards(category, btn) {
